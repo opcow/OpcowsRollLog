@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: Opcow's Roll Log
-## Version: 0.1.0
+## Version: 0.1.1
 ## Notes: A log of recent group loot rolls: who chose need, greed, disenchant or pass on each item, what they rolled and who won. Opens from a tab at a screen edge.
 ## Author: Opcow
 ## IconTexture: Interface\Buttons\UI-GroupLoot-Dice-Up
