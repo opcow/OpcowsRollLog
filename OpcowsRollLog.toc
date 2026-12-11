@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Opcow's Roll Log
+## Version: 0.1.0
+## Notes: Logs group loot rolls: who chose need, greed or pass on each item and what they rolled. Docks to a screen edge.
+## Author: Opcow
+## IconTexture: Interface\Buttons\UI-GroupLoot-Dice-Up
+## SavedVariablesPerCharacter: OpcowsRollLogDB
+OpcowsRollLog.lua
+Panel.lua

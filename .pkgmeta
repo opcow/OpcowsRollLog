@@ -1,0 +1,6 @@
+package-as: OpcowsRollLog
+
+manual-changelog: CHANGELOG.md
+
+ignore:
+  - .claude
