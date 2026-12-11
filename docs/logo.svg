@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#2a2350"/>
+      <stop offset="0.6" stop-color="#171331"/>
+      <stop offset="1" stop-color="#0b0918"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.35" stop-color="#e2b048"/>
+      <stop offset="0.7" stop-color="#a8761c"/>
+      <stop offset="1" stop-color="#f0cf6a"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e6cf98"/>
+      <stop offset="0.12" stop-color="#f6e7c1"/>
+      <stop offset="0.88" stop-color="#f6e7c1"/>
+      <stop offset="1" stop-color="#e6cf98"/>
+    </linearGradient>
+    <linearGradient id="roll" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9ad74"/>
+      <stop offset="0.45" stop-color="#f6e7c1"/>
+      <stop offset="1" stop-color="#a88a52"/>
+    </linearGradient>
+    <linearGradient id="dieTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4dccb"/>
+    </linearGradient>
+    <linearGradient id="dieLeft" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9e1cf"/>
+      <stop offset="1" stop-color="#bfb39a"/>
+    </linearGradient>
+    <linearGradient id="dieRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfc4ac"/>
+      <stop offset="1" stop-color="#9c8f74"/>
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+    <!-- an isometric die, centred on its top corner group; size ~ 120 -->
+    <g id="die">
+      <path d="M0,-60 L56,-32 L0,-4 L-56,-32 Z" fill="url(#dieTop)" stroke="#2a1d08" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M-56,-32 L0,-4 L0,60 L-56,32 Z" fill="url(#dieLeft)" stroke="#2a1d08" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M56,-32 L0,-4 L0,60 L56,32 Z" fill="url(#dieRight)" stroke="#2a1d08" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- background tile -->
+  <rect x="8" y="8" width="496" height="496" rx="64" fill="url(#bg)"/>
+  <rect x="8" y="8" width="496" height="496" rx="64" fill="none" stroke="url(#gold)" stroke-width="10"/>
+
+  <!-- warm glow behind the scroll -->
+  <ellipse cx="236" cy="236" rx="180" ry="170" fill="#ffd23f" opacity="0.2" filter="url(#blur)"/>
+
+  <!-- the log: an unrolled scroll -->
+  <rect x="96" y="92" width="280" height="300" fill="url(#paper)" stroke="#5a3a14" stroke-width="5"/>
+  <rect x="80" y="70" width="312" height="34" rx="17" fill="url(#roll)" stroke="#5a3a14" stroke-width="5"/>
+  <rect x="80" y="380" width="312" height="34" rx="17" fill="url(#roll)" stroke="#5a3a14" stroke-width="5"/>
+
+  <!-- log rows: item icon, name line, roll number -->
+  <g stroke="#5a3a14" stroke-width="3">
+    <rect x="118" y="124" width="40" height="40" rx="6" fill="#a335ee"/>
+    <rect x="118" y="184" width="40" height="40" rx="6" fill="#0070dd"/>
+    <rect x="118" y="244" width="40" height="40" rx="6" fill="#1eff00"/>
+    <rect x="118" y="304" width="40" height="40" rx="6" fill="#0070dd"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path d="M176,138 L278,138" stroke="#8a6a3a"/>
+    <path d="M176,154 L240,154" stroke="#8a6a3a" opacity="0.55" stroke-width="5"/>
+    <path d="M176,198 L264,198" stroke="#8a6a3a"/>
+    <path d="M176,214 L232,214" stroke="#8a6a3a" opacity="0.55" stroke-width="5"/>
+    <path d="M176,258 L284,258" stroke="#8a6a3a"/>
+    <path d="M176,274 L246,274" stroke="#8a6a3a" opacity="0.55" stroke-width="5"/>
+    <path d="M176,318 L256,318" stroke="#8a6a3a"/>
+    <path d="M176,334 L226,334" stroke="#8a6a3a" opacity="0.55" stroke-width="5"/>
+  </g>
+  <!-- roll numbers: the winner in green -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="30" text-anchor="end">
+    <text x="356" y="155" fill="#2e8a3a">98</text>
+    <text x="356" y="215" fill="#7a5a2a">41</text>
+    <text x="356" y="275" fill="#7a5a2a">73</text>
+    <text x="356" y="335" fill="#7a5a2a">12</text>
+  </g>
+
+  <!-- dice -->
+  <ellipse cx="392" cy="470" rx="110" ry="18" fill="#000" opacity="0.5" filter="url(#soft)"/>
+  <circle cx="380" cy="390" r="110" fill="#ffd23f" opacity="0.18" filter="url(#blur)"/>
+  <g transform="translate(344,418) rotate(-8)">
+    <use href="#die"/>
+    <!-- top: 1 -->
+    <ellipse cx="0" cy="-32" rx="11" ry="6" fill="#c0392b"/>
+    <!-- left: 2 -->
+    <ellipse cx="-40" cy="-6" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="-16" cy="34" rx="6" ry="8" fill="#2a1d08"/>
+    <!-- right: 3 -->
+    <ellipse cx="14" cy="34" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="28" cy="15" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="42" cy="-4" rx="6" ry="8" fill="#2a1d08"/>
+  </g>
+  <g transform="translate(440,392) rotate(10) scale(0.78)">
+    <use href="#die"/>
+    <!-- top: 5 -->
+    <ellipse cx="0" cy="-32" rx="9" ry="5" fill="#2a1d08"/>
+    <ellipse cx="-26" cy="-32" rx="8" ry="4.5" fill="#2a1d08"/>
+    <ellipse cx="26" cy="-32" rx="8" ry="4.5" fill="#2a1d08"/>
+    <ellipse cx="0" cy="-46" rx="8" ry="4.5" fill="#2a1d08"/>
+    <ellipse cx="0" cy="-18" rx="8" ry="4.5" fill="#2a1d08"/>
+    <!-- left: 4 -->
+    <ellipse cx="-40" cy="-6" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="-16" cy="6" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="-40" cy="22" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="-16" cy="34" rx="6" ry="8" fill="#2a1d08"/>
+    <!-- right: 2 -->
+    <ellipse cx="16" cy="34" rx="6" ry="8" fill="#2a1d08"/>
+    <ellipse cx="40" cy="-6" rx="6" ry="8" fill="#2a1d08"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#fff8d6">
+    <path d="M436,72 l6,20 l20,6 l-20,6 l-6,20 l-6,-20 l-20,-6 l20,-6 z"/>
+    <path d="M52,250 l4,13 l13,4 l-13,4 l-4,13 l-4,-13 l-13,-4 l13,-4 z" opacity="0.8"/>
+    <path d="M440,214 l4,13 l13,4 l-13,4 l-4,13 l-4,-13 l-13,-4 l13,-4 z" opacity="0.7"/>
+  </g>
+</svg>

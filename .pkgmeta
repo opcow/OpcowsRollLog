@@ -3,4 +3,5 @@ package-as: OpcowsRollLog
 manual-changelog: CHANGELOG.md
 
 ignore:
+  - docs
   - .claude
